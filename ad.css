@@ -1,0 +1,298 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+@font-face {
+    font-family: Proxima Nova;
+    src: url(https://cdn.prod.website-files.com/66a031f…/68ed3b5…_proximanova-regularitalic-webfont.woff2) format("woff2"), url(https://cdn.prod.website-files.com/66a031f…/68ed3b5…_proximanova-regitalic-webfont.woff2) format("woff2");
+    font-weight: 400;
+    font-style: italic;
+    font-display: swap;
+}
+
+.ruka {
+    display: flex;
+    gap: 60px;
+    padding-left: 60px;
+    color: antiquewhite;
+    position: relative;
+
+
+}
+
+header {
+    position: fixed;
+    z-index: 1000;
+
+}
+
+.ruka1 {
+    top: -6vh;
+}
+
+.ruka2 {
+    top: -10vh;
+    left: 2000px;
+}
+
+.chalta {
+    height: 8vh;
+    width: 2000px;
+    background-color: rgb(10, 7, 7);
+
+}
+
+.head {
+    display: flex;
+    height: 9vh;
+    width: 100vw;
+    background-color: #d8d1b5;
+    margin-top: -8vh;
+    gap: 10vw;
+    box-shadow: 0 0 7px 0;
+
+}
+
+#e {
+    height: 50px;
+}
+
+#ea {
+    height: 15px;
+    margin-left: 10px;
+    transition: 0.5s;
+}
+
+#eb {
+    height: 15px;
+    margin-left: 10px;
+    transition: 0.5s;
+}
+
+.head .cont ul {
+    display: flex;
+    list-style: none;
+    font-size: 2.5vh;
+    gap: 2.8vw;
+    font-family: Proxima Nova, Arial, sans-serif;
+    padding-top: 1.2vh;
+
+
+}
+
+.head .cont ul a {
+    text-decoration: none;
+}
+
+.cont {
+    display: flex;
+    margin-left: 2vw;
+    margin-top: 2vh;
+    gap: 1vw;
+}
+
+.cont2 {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    gap: 13px;
+}
+
+.cont2 button {
+    height: 70%;
+    border: none;
+    width: 7vw;
+    font-size: 1.3vw;
+    font-weight: 600;
+    font-family: Proxima Nova, Arial, sans-serif;
+    border-radius: 7px;
+
+}
+
+main {
+    padding-top: 23vh;
+    background-color: #d8d1b5;
+
+}
+
+.img1 {
+    height: 40vh;
+    width: 40vh;
+    margin-left: 9.9vw;
+    background-image: url("https://combo.staticflickr.com/66a031f9fc343c5e42d965ca/66ba7c9da1c31a04c651ee06_Hero%201.avif");
+background-size: cover;
+}
+
+.img2 {
+    height: 40vh;
+    width: 60vh;
+     background-image: url("https://combo.staticflickr.com/66a031f9fc343c5e42d965ca/66ba7f8b6ce1b219366751dd_Hero%202.avif");
+background-size: cover;
+}
+
+.img1,
+.img2 {
+    
+    position: relative;
+    top: -4vh;
+    color: aliceblue;
+    text-align: end;
+    padding: 10px;
+}
+
+.firstc {
+    display: flex;
+    gap: 8vw;
+}
+
+.kikh1 h1 {
+    font-size: 14vh;
+    line-height: 11vh;
+    font-family: Proxima Nova, Arial, sans-serif;
+    color: rgb(24, 24, 24);
+    letter-spacing: -6px;
+    font-weight: 700;
+
+}
+
+.kikh1 {
+    padding-left: 3vw;
+
+}
+
+.kikh1 button {
+    height: 8vh;
+    border: none;
+    width: 7vw;
+    font-size: 1.3vw;
+    font-weight: 600;
+    font-family: Proxima Nova, Arial, sans-serif;
+    border-radius: 7px;
+    margin-top: 20px;
+
+}
+
+.guma {
+    height: 78vh;
+    width: 98vw;
+    border: 2px solid;
+    margin: 1vh;
+    transform: rotate(-0.8deg);
+}
+
+.tasbeer {
+    height: 93%;
+    width: 100%;
+    background-image: url("poo.png");
+    background-size: cover;
+}
+
+.chalu {
+    height: 7%;
+    width: 100%;
+    background-color: #0966e78e;
+    display: flex;
+}
+
+.chaua {
+    display: flex;
+    font-family: Proxima Nova, Arial, sans-serif;
+    font-size: 10px;
+    gap: 40px;
+    width: 200%;
+    position: relative;
+    top: -3.5vh;
+    right: 1700px;
+
+}
+
+.chaua img {
+    height: 25px;
+}
+
+.ggg {
+    height: 100vh;
+    width: 90vw;
+    margin-top: 40px;
+
+}
+
+.kikh3 {
+    font-size: 7vh;
+    line-height: 11vh;
+    font-family: Proxima Nova, Arial, sans-serif;
+    color: rgb(24, 24, 24);
+    letter-spacing: -6px;
+    font-weight: 700;
+    text-transform: uppercase;
+    padding-left: 15px;
+}
+
+.potos {
+    gap: 2vw;
+}
+
+.img3 {
+    height: 45vh;
+    width: 120vw;
+   
+    margin-left: 4vw;
+    margin-top: 30px;
+     background-image: url("https://combo.staticflickr.com/66a031f9fc343c5e42d965ca/66a3e263d52b01e743a74f34_photo-3-hm.avif");
+background-size: cover;
+
+}
+
+.potos h2 {
+    font-family: Proxima Nova, Arial, sans-serif;
+    font-size: 30px;
+    font-weight: 100;
+}
+
+.img4 {
+    height: 50vh;
+    width: 85vw;
+    
+    position: relative;
+    bottom: 5vh;
+    margin-top: 30px;
+     background-image: url("https://combo.staticflickr.com/66a031f9fc343c5e42d965ca/66a3e2633570cc7dff765281_photo-4-hm.avif");
+background-size: cover;
+
+}
+
+.potos {
+    display: flex;
+}
+
+.potos img {
+    height: 25px;
+    transform: rotate(-90deg);
+}
+
+.potos a {
+    color: rgb(255, 0, 119);
+    text-decoration: underline;
+    font-weight: 600;
+
+}
+
+footer {
+    height: 700px;
+    width: 100%;
+    background-color: black;
+}
+
+#oa:hover {
+    #ea {
+        transform: rotate(540deg);
+    }
+}
+
+#ob:hover{
+    #eb{
+    transform: rotate(540deg);
+}
+}
